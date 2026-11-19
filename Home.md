@@ -1,5 +1,3 @@
-## AI Provider Mistral
-
 Connect Backdrop’s AI features to Mistral models. Mistral can generate text, analyze images, transcribe speech, and extract text and tables from PDFs. Use it for chat, search embeddings, moderation, audio, or document OCR.
 
 ## Set up
